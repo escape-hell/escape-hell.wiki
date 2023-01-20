@@ -12,3 +12,13 @@
 ## 브랜치 명 컨벤션
 - `!HOTFIX:` 급하게 치명적인 버그를 고쳐야하는 경우
 - `feature/기능명`
+
+# 관련링크
+
+## 프로젝트
+
+[피그마 링크](https://www.figma.com/file/8P745EgxuVtyyZ0xnfELRV/%EC%9D%B4%EC%8A%A4%EC%BC%80%EC%9D%B4%ED%94%84%ED%97%AC?t=MxPxjEBRftvz0amk-6)
+
+[노션링크](https://teamsparta.notion.site/230120-React-af89110ade9e4cef928834bb4f2d159c)
+
+
