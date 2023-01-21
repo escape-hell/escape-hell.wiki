@@ -24,7 +24,7 @@
 - `!HOTFIX:` 급하게 치명적인 버그를 고쳐야하는 경우
 - `feature/기능명`
 
-master와 dev 이외 모든 브랜치는 merge이후 삭제합니다.
+`master`와 `dev` 이외 모든 브랜치는 `merge`이후 삭제합니다.
 
 # 관련링크
 
