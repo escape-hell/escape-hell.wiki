@@ -44,5 +44,7 @@ npx tailwindcss -i ./src/index.css -o ./dist/output.css --watch
 
 [노션링크](https://teamsparta.notion.site/230120-React-af89110ade9e4cef928834bb4f2d159c)
 
+[S.A. 링크](https://www.notion.so/Escape-Hell-594ac847f0fe4296abcc467103af0d8d)
+
 [깃헙 프로젝트](https://github.com/orgs/escape-hell/projects/1/views/1?layout=board)
 
