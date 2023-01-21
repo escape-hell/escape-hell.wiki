@@ -21,4 +21,5 @@
 
 [노션링크](https://teamsparta.notion.site/230120-React-af89110ade9e4cef928834bb4f2d159c)
 
+[깃헙 프로젝트](https://github.com/orgs/escape-hell/projects/1/views/1?layout=board)
 
