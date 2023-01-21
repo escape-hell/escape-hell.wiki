@@ -26,6 +26,16 @@
 
 `master`와 `dev` 이외 모든 브랜치는 `merge`이후 삭제합니다.
 
+# 서버 구동
+
+```sh
+npm start
+```
+
+```sh
+npx tailwindcss -i ./src/index.css -o ./dist/output.css --watch
+```
+
 # 관련링크
 
 ## 프로젝트
