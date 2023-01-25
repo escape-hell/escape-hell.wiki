@@ -49,4 +49,4 @@ npx tailwindcss -i ./src/index.css -o ./dist/output.css --watch
 
 [깃헙 프로젝트](https://github.com/orgs/escape-hell/projects/1/views/1?layout=board)
 
-[Supabase 링크]()
+[Supabase 링크] ()
